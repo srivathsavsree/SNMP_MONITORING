@@ -62,9 +62,9 @@ cp .env.example .env
 
 Edit `.env` with your credentials:
 ```
-MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/snmp_monitor?retryWrites=true&w=majority
-TELEGRAM_TOKEN=your_telegram_bot_token
-TELEGRAM_CHAT_ID=your_telegram_chat_id
+MONGO_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/<database>?retryWrites=true&w=majority
+TELEGRAM_TOKEN=<your_telegram_bot_token>
+TELEGRAM_CHAT_ID=<your_telegram_chat_id>
 ```
 
 5. Run the application:
