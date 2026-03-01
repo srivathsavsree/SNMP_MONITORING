@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SNMP Network Monitoring</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h2>SNMP Network Monitoring Dashboard</h2>
+
+<div class="toolbar">
+    <select id="deviceSelect"></select>
+    <div class="last-seen">Last Seen: <span id="lastSeen">-</span></div>
+</div>
+
+<div class="cards">
+    <div class="card">
+        <div class="label">Device</div>
+        <div class="value" id="device">-</div>
+    </div>
+    <div class="card">
+        <div class="label">IP</div>
+        <div class="value" id="ip">-</div>
+    </div>
+    <div class="card">
+        <div class="label">Status</div>
+        <div class="value" id="status">-</div>
+    </div>
+    <div class="card">
+        <div class="label">Prediction</div>
+        <div class="value" id="prediction">-</div>
+    </div>
+    <div class="card">
+        <div class="label">CPU</div>
+        <div class="value"><span id="cpu">-</span>%</div>
+    </div>
+    <div class="card">
+        <div class="label">Memory</div>
+        <div class="value"><span id="memory">-</span> MB</div>
+    </div>
+    <div class="card">
+        <div class="label">Temperature</div>
+        <div class="value"><span id="temp">-</span> °C</div>
+    </div>
+    <div class="card">
+        <div class="label">Uptime</div>
+        <div class="value" id="uptime">-</div>
+    </div>
+    <div class="card">
+        <div class="label">In Traffic</div>
+        <div class="value"><span id="inTraffic">-</span> Mbps</div>
+    </div>
+    <div class="card">
+        <div class="label">Out Traffic</div>
+        <div class="value"><span id="outTraffic">-</span> Mbps</div>
+    </div>
+    <div class="card">
+        <div class="label">In Errors</div>
+        <div class="value" id="inErrors">-</div>
+    </div>
+    <div class="card">
+        <div class="label">Out Errors</div>
+        <div class="value" id="outErrors">-</div>
+    </div>
+    <div class="card wide">
+        <div class="label">Alerts</div>
+        <div class="value" id="alerts">None</div>
+    </div>
+</div>
+
+<div class="chart-card">
+    <canvas id="trafficChart"></canvas>
+</div>
+
+<script src="/static/charts.js"></script>
+
+</body>
+</html>

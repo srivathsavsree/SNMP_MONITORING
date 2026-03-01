@@ -1,0 +1,21 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+MONGO_URI = os.getenv("MONGO_URI")
+DB_NAME = "snmp_monitor"
+COLLECTION = "metrics"
+
+CPU_WARN = 1
+CPU_CRIT = 3
+TEMP_WARN = 60
+TEMP_CRIT = 70
+DEVICE_TIMEOUT = 30 
+
+ALERT_COOLDOWN_SECONDS = 300
+HEARTBEAT_INTERVAL_SECONDS = 3600
+MONITOR_INTERVAL_SECONDS = 60
+
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
